@@ -1,0 +1,99 @@
+.landingPageContainer {
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+  /* font-size: 2rem; */
+  width: 100vw;
+  height: 100vh;
+  background: url('../public/background.png') no-repeat;
+  background-size: cover;
+  color: white;
+}
+
+.landingPageContainer nav {
+    justify-content: space-between;
+    padding-inline: 1.2rem;
+    padding-block: 1.6rem;
+    display: flex;
+    align-items: center;
+}
+
+.landingPageContainer nav h2 {
+    font-size: 1.8rem;
+}
+.landingPageContainer nav .navList {
+    display: flex;
+    gap: 1.6rem;
+}
+.landingPageContainer nav .navList p {
+    cursor: pointer;
+}
+/* .navbar {
+  display: flex;
+  color: #ffffff;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: rgba(255, 255, 255, 0.8); 
+ }   */
+
+.landingMainContainer {
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 3rem;
+    height: 70vh;
+    align-items: center;
+}
+
+
+.landingMainContainer > div:nth-child(1) {
+    font-size: 1.8rem;
+}
+.landingMainContainer > div:nth-child(1) div[role="button"] {
+    background-color: #D97500;
+    width: fit-content;
+    padding: 1rem;
+    border-radius: 20px;
+    margin-top: 1.4rem;
+}
+.landingMainContainer > div:nth-child(1) div[role="button"] a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.7rem;
+}
+.landingMainContainer > div:nth-child(2) img{
+    height: 70vh;
+    width: auto;
+}
+
+.navBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 20px;
+    text-align: center;
+}
+
+.meetContainer {
+    display: flex;
+    padding-inline: 20px;
+    height: 80vh;
+    gap:10vw;
+    justify-content: center;
+}
+
+.leftPanel{
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.rightPanel{
+    display: flex;
+    align-items: center;
+}
+
+.rightPanel > img {
+    width: 30vw;
+    height: auto;
+    border-radius: 20px;
+}
